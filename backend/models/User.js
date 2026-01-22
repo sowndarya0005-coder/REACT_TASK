@@ -1,4 +1,4 @@
-const mongoose=require('mongoose')
+const mongoose=require('mongoose');
 
 const userSchema=mongoose.Schema({
     name:{          //field
@@ -6,13 +6,13 @@ const userSchema=mongoose.Schema({
     },
     email:{
         type:String,
-        required:true,       //this means compulsory, no optional
+        required:true,      //this means compulsory, no optional
         unique:true         //same email not accept..unique ones only
     },
     password:{
         type:String,
         required:true
     }
-})
+});
 
-module.exports=mongoose.model('User',userSchema)
+module.exports=mongoose.model('User',userSchema);

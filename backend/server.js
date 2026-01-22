@@ -1,12 +1,10 @@
-const express=require('express')
-const mongoose=require('mongoose')
-const dotenv=require('dotenv')
+const express=require('express');
+const app = express();
+const mongoose=require('mongoose');
+const dotenv=require('dotenv');
 
 // Load environment variables
 dotenv.config();
-
-const app = express();
-
 // Middleware
 app.use(express.json());
 
@@ -17,8 +15,7 @@ mongoose.connect(process.env.MONGO_URI)
 
 // Import ROUTERS (not controllers!)
 const authRoutes = require('./routes/authRoutes');
-const taskRoutes = require('./routes/taskRoutes')
-
+const taskRoutes = require('./routes/taskRoutes');
 
 // Use ROUTERS
 app.use('/auth', authRoutes);
@@ -35,8 +32,8 @@ app.get('/api',(req,res)=>{
 
 app.post('/api',(req,res)=>{
 const temp=req.body;
-console.log(temp);
-res.send("Data received via POST request");
+res.send(temp);
+//res.send("Data received via POST request");
 })
 
 
