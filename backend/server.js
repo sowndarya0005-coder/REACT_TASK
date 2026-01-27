@@ -2,9 +2,11 @@ const express=require('express');
 const app = express();
 const mongoose=require('mongoose');
 const dotenv=require('dotenv');
+const cors=require('cors')
 
 // Load environment variables
 dotenv.config();
+app.use(cors());
 // Middleware
 app.use(express.json());
 
@@ -41,6 +43,8 @@ res.send(temp);
 app.listen(4000,()=>{
     console.log('server running on port 4000');
 })
+
+//deploy link - https://react-task-erx4.onrender.com
 
 /*
 //initially js was browser language but with node js it can be used for backend as well(server side programming)

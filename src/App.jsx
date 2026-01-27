@@ -12,7 +12,7 @@ import Effect from './Hooks/Effect'
 const App = () => {
   return (
       <>
-    {/* <User name ="Subalakshmi R" department="ECE" skills={['HTML','CSS','JAVASCRIPT','JAVA']}/> */}
+    {/* <User name ="Sowndarya R" department="ECE" skills={['HTML','CSS','JAVASCRIPT','JAVA']}/> */}
     <Routes>
 
       {/* <Route path= "/" Component={Home}/>
