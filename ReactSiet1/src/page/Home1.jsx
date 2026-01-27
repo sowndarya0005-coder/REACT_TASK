@@ -4,7 +4,7 @@ import Profile from '../component/Profile'
 import Form from '../hooks/Form'
 import State from '../hooks/State'
 
-const Home = () => {
+const Home1 = () => {
   return (
     <div>
             <Profile name="Sowndarya" age={20} skills={["HTML","CSS","JS","JAVA","FIGMA"]}/>
@@ -15,4 +15,4 @@ const Home = () => {
   )
 }
 
-export default Home
+export default Home1
