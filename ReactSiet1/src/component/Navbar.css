@@ -1,0 +1,21 @@
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    background-color: rgb(2, 255, 255);
+    color: rgb(4, 20, 172);
+    font-size: larger;
+}
+.navbar li{
+    list-style: none;
+}
+.navbar li:hover{
+    color: blueviolet;
+}
+.navbar li a{
+    text-decoration: none;
+    color: black;
+}
+.navbar li a:hover{
+    color: red;
+    text-decoration: dashed;
+}
