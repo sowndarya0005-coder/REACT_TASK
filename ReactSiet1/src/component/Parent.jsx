@@ -1,5 +1,5 @@
-import React from 'react'
-import Child from './Child'
+import React from 'react';
+import Child from './Child';
 
 const Parent = () => {
     const getData=(data)=>{
@@ -12,4 +12,4 @@ const Parent = () => {
   )
 }
 
-export default Parent
+export default Parent;

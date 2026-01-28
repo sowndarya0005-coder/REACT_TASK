@@ -6,8 +6,9 @@ import {BrowserRouter} from 'react-router-dom'
 
 
 createRoot(document.getElementById('root')).render(
-  <StrictMode>
-    <BrowserRouter>
+   //its runs all the  life cycle of react and checks..if any error occurs its through in console..it mount and unmount..when we are working again it back to mount
+    <StrictMode> 
+   <BrowserRouter>
     <App />
     </BrowserRouter>
   </StrictMode>,

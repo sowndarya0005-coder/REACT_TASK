@@ -1,16 +1,20 @@
 import Profile from './component/Profile'
+import Navbar from './component/Navbar'
 import State from './hooks/State'
 import Parent from './component/Parent'
 import Form from './hooks/Form'
-
 import Home from './page/Home1'
 import About from './page/About1'
-import Navbar from './component/Navbar'
 import Contact from './page/Contact1'
 import Service from './page/Service'
 import { Routes, Route } from 'react-router-dom'
 import ProductDetails from './page/ProductDetails'
 import Product from './page/Product'
+import Reducer from './hooks/Reducer'
+import { createContext } from 'react'
+
+export const userContext=createContext()
+
 
 const App = () => {
   return (   //inside return only one parent tag should be given...inside that parent tag we can create multiple child tag..
@@ -22,8 +26,12 @@ const App = () => {
       <Route path="/" element={<Home/>} />
       <Route path="/about" element={<About/>} />
       <Route path="/contact" element={<Contact/>} />
+      
       <Route path="/service" element={<Service/>} />
       <Route path="/product" element={<Product/>} />
+      <Route path="/state" element={<State/>} />
+      <Route path="/form" element={<Form/>} />
+      <Route path="/reducer" element={<Reducer/>} />
       <Route path="/product/:id" element={<ProductDetails/>} />
     </Routes>
 

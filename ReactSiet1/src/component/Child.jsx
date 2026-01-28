@@ -1,4 +1,4 @@
-import React from 'react'
+import React from 'react';
 
 const Child = ({send}) => {
   return (
@@ -8,4 +8,4 @@ const Child = ({send}) => {
   )
 }
 
-export default Child
+export default Child;
